@@ -1,0 +1,38 @@
+[0.536s] Invoking command in '/home/spenta/chapter3/topic_practice_ws/src/status_publisher': PYTHONPATH=/home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/status_publisher build --build-base /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build install --record /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/install.log --single-version-externally-managed install_data
+[0.709s] running egg_info
+[0.709s] creating build/status_publisher/status_publisher.egg-info
+[0.710s] writing build/status_publisher/status_publisher.egg-info/PKG-INFO
+[0.710s] writing dependency_links to build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[0.710s] writing entry points to build/status_publisher/status_publisher.egg-info/entry_points.txt
+[0.710s] writing requirements to build/status_publisher/status_publisher.egg-info/requires.txt
+[0.710s] writing top-level names to build/status_publisher/status_publisher.egg-info/top_level.txt
+[0.711s] writing manifest file 'build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[0.711s] reading manifest file 'build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[0.712s] adding license file 'LICENSE'
+[0.712s] writing manifest file 'build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[0.712s] running build
+[0.712s] running build_py
+[0.712s] creating /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build
+[0.713s] creating /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build/lib
+[0.713s] creating /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build/lib/status_publisher
+[0.713s] copying status_publisher/sys_status_pub.py -> /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build/lib/status_publisher
+[0.713s] copying status_publisher/__init__.py -> /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build/lib/status_publisher
+[0.713s] running install
+[0.713s] running install_lib
+[0.714s] creating /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[0.714s] copying /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[0.714s] copying /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build/lib/status_publisher/__init__.py -> /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[0.715s] byte-compiling /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc
+[0.716s] byte-compiling /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/python3.10/site-packages/status_publisher/__init__.py to __init__.cpython-310.pyc
+[0.717s] running install_data
+[0.717s] creating /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/share/ament_index
+[0.717s] creating /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/share/ament_index/resource_index
+[0.717s] creating /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/share/ament_index/resource_index/packages
+[0.717s] copying resource/status_publisher -> /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/share/ament_index/resource_index/packages
+[0.717s] copying package.xml -> /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/share/status_publisher
+[0.717s] running install_egg_info
+[0.718s] Copying build/status_publisher/status_publisher.egg-info to /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[0.719s] running install_scripts
+[0.739s] Installing sys_status_pub script to /home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/status_publisher
+[0.739s] writing list of installed files to '/home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/install.log'
+[0.772s] Invoked command in '/home/spenta/chapter3/topic_practice_ws/src/status_publisher' returned '0': PYTHONPATH=/home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/spenta/chapter3/topic_practice_ws/src/status_publisher/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/status_publisher build --build-base /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/build install --record /home/spenta/chapter3/topic_practice_ws/src/status_publisher/build/status_publisher/install.log --single-version-externally-managed install_data
